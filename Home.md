@@ -11,4 +11,24 @@ some feature of this ATD are  1. the most favorable point of this type is to mak
 * **components and subcomponents needed**: ATD requires power supply from a DC source, and if it is an AC source it can be converted to DC using an adapter. And rotatory component to rotate the DC motor which is rated 100/60 rotations per minute. It requires a strong base. ZIG ZAG blades to cut the tape accurately. It requires some rotating parts to dispense the tape. And the sensor is used to detect the presence of tape to carryon next step of dispensing and cutting the tape.
 [instructions](https://www.instructables.com/id/Tape-Dispenser/)  are given in this link. And in this type, we can see more of mechanical work than electronic work as only 50 percent of th work is done by machine.
 * **detailing about the parts used**:
-components or parts used - [DC motor](https://www.electronicscomp.com/100-rpm-centre-shaft-dc-geared-motor-india?gclid=CjwKCAiAg9rxBRADEiwAxKDTupq4r5oHcDHsheZH-N8I6iH_TL1qnir1LnWv7zgU5I5zaGMmHdRQzhoCKSAQAvD_BwE) - electronic device to dispense the tape, stand- mechanical material to hold the system, plastic material to cover the whole system.[conveyor belt](https://www.amazon.in/Easy-Electronics-Track-Belt-Tyre/dp/B06XQFBRL4/ref=pd_sbs_328_1/260-9066635-4295228?_encoding=UTF8&pd_rd_i=B06XQFBRL4&pd_rd_r=fbd44d35-b48b-42a6-8c22-de101d355e58&pd_rd_w=2wmOL&pd_rd_wg=cnVlc&pf_rd_p=fbf43daf-8fb3-47b5-9deb-ae9cce3969a9&pf_rd_r=2Y3N4XVJT5CXGAEHG67X&psc=1&refRID=2Y3N4XVJT5CXGAEHG67X)  to bring the tape into the user hand.  
+components or parts used -![DC motor ](https://www.electronicscomp.com/image/cache/catalog/dc-geared-motor-center-shaft-white-gearbox-500x500.jpg) - electronic device to dispense the tape, stand- mechanical material to hold the system, plastic material to cover the whole system.
+![wires](https://images-na.ssl-images-amazon.com/images/I/51yikNJke-L.jpg) : to connect devices
+![blades](file:///C:/Users/HP/Downloads/BL100_1.9155bcd73494%20(1).webp) : to cut the dispensed tape.
+![two channel relay module :](https://images-na.ssl-images-amazon.com/images/I/613bHaimErL._SL1100_.jpg): This module contains two relays that are electrically isolated from the controlling input. The relays can be used to switch higher voltage and current loads than a microcontroller can traditionally accomplish.
+![IR sensor](https://images-na.ssl-images-amazon.com/images/I/51U%2BWAEDOcL._SL1200_.jpg): this detects the presence of tape so that it can carry on with further steps of dispensing. 
+* **few direct solutions to need statement** : 
+![Allespack Automatic Tape Dispenser Machine, M-1000](https://img.moglimg.com/p/I/9/Q/d/MINI9QO0IBAH3.jpg): KEY FEATURES
+Tape width: 7-50 mm.
+Cut Length: 5-999 mm, Digital Length Adjustment.
+Ideal for medium production facilities in many industries.
+Auto Mode & Manual Mode are both available.
+Adjustable pressure feed to help prevent curling of tape.
+![Bloomerang Automatic Tape Dispenser Tape Cutter Packaging Machine](https://images-na.ssl-images-amazon.com/images/I/61hTlKRJd-L._SL1200_.jpg): Bloomerang Automatic Tape Dispenser Tape Cutter Packaging Machine
+![90 Degree Mechanical Automatic Tape Dispenser Cutting Machine Any Colour (46mm)](https://images-na.ssl-images-amazon.com/images/I/41PGEYrMGYL.jpg): 90 Degree Mechanical Automatic Tape Dispenser Cutting Machine Any Colour (46mm)
+![HeavyDuty Automatic Tape Dispenser, 1" or 3" Core with Gift Tape](https://images-na.ssl-images-amazon.com/images/I/51qve2jOARL._SX466_.jpg):HeavyDuty Automatic Tape Dispenser, 1" or 3" Core with Gift Tape
+It is perfect choice for packaging at supermarket, factories, businesses and other related purposes. Its weighs enough and it does not easily move around even if you cut the tape with only one hand.(A
+When rotate the knob with your hand ,Tape Dispenser automatically cuts the tape into pieces, which increases work efficiency. and prevents the consumers from getting a cut because the blades are insta
+It cuts the tape into pieces with equal length (1.45 in).
+The maximum width of the tape that can be used with tape Dispenser should be less than 1.5 inch. You can increase efficiency of your work as you can cut 2 or 3 tapes with narrow width at once.
+
+
