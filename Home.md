@@ -1,0 +1,13 @@
+**need statement**: Requirement for the automatic tape dispenser to be used in the gift shop which reduces human effort and also reduces the time required for the wrapping of the gifts. And machine should be portable and userfriendly. dispenser should be light in weight. 
+
+* There are some existing solution for this need statement. And there are different types of automatic tape dispenser which have come into existence because of the more need for a particular function. And depending upon the need engineers designed different types of automatic cape dispenser. 
+[ATD 50 percent machine](https://www.instructables.com/id/Tape-Dispenser/)
+this link would take you to the tape dispenser machine where 50 percent of the work is done by machine and rest by human. 
+
+[ATD 80 percent machine work](https://www.youtube.com/watch?v=aW5a5DCNsb4)
+this youtube link will take you to the page where 80 percent of the work is done by machine. 
+some feature of this ATD are  1. the most favorable point of this type is to make multiple workers can use it at the same time. 2. The sensor detects the absence when the tape is taken off, then this machine will turn to cut new tapes immediately.
+*** components and subcomponents needed**: ATD requires power supply from a DC source, and if it is an AC source it can be converted to DC using an adapter. And rotatory component to rotate the DC motor which is rated 100/60 rotations per minute. It requires a strong base. ZIG ZAG blades to cut the tape accurately. It requires some rotating parts to dispense the tape. And the sensor is used to detect the presence of tape to carryon next step of dispensing and cutting the tape.
+[instructions](https://www.instructables.com/id/Tape-Dispenser/)  are given in this link. And in this type, we can see more of mechanical work than electronic work as only 50 percent of th work is done by machine.
+**detailing about the parts used**:
+components or parts used - [DC motor](https://www.electronicscomp.com/100-rpm-centre-shaft-dc-geared-motor-india?gclid=CjwKCAiAg9rxBRADEiwAxKDTupq4r5oHcDHsheZH-N8I6iH_TL1qnir1LnWv7zgU5I5zaGMmHdRQzhoCKSAQAvD_BwE) - electronic device to dispense the tape, stand- mechanical material to hold the system, plastic material to cover the whole system.[conveyor belt](https://www.amazon.in/Easy-Electronics-Track-Belt-Tyre/dp/B06XQFBRL4/ref=pd_sbs_328_1/260-9066635-4295228?_encoding=UTF8&pd_rd_i=B06XQFBRL4&pd_rd_r=fbd44d35-b48b-42a6-8c22-de101d355e58&pd_rd_w=2wmOL&pd_rd_wg=cnVlc&pf_rd_p=fbf43daf-8fb3-47b5-9deb-ae9cce3969a9&pf_rd_r=2Y3N4XVJT5CXGAEHG67X&psc=1&refRID=2Y3N4XVJT5CXGAEHG67X)  to bring the tape into the user hand.  
