@@ -73,7 +73,7 @@ sl.no|Function
 08.|Cutting of the tape. 
 09.|Withdrawal of the tape.
 ### function tree for our need statement :
-![function tree](https://github.com/O-Division-2019-2020-Even/Repo-12/blob/master/exploration-Copy.jpg)
+
 
 
 
