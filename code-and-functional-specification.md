@@ -119,7 +119,8 @@ else
 ## functional specification
 |s.no|functions|specifications|
 -----|----|-----
-
+1.|dispensing the tape|motor has to rotate in one particular direction when key 'a' is presses and motor should stop rotating when key 'b' is pressed
+2.| cutting the tape|motor has to make one rotation when key 'a' is pressed 
 
 
 
